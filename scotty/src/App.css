@@ -1,13 +1,30 @@
-* {
+@font-face {
+  font-family: 'Poppins Regular';
+  src: url('Design/Font/Poppins-Regular.ttf');
+  font-weight: normal;
+  font-size: normal;
+}
+
+@font-face {
+  font-family: 'Scenarie Regular';
+  src: url('Design/Font/Scenarie-Display-DEMO-BF64f195a4b778a.ttf');
+  font-weight: normal;
+  font-size: normal;
+}
+
+
+body {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  overflow-x : clip; 
 }
 
-body {
+.App {
   font-family: Arial, sans-serif;
   color: #333;
-  height: 100vh;
+  height: 400vh;
+  width: 100vw;
   display: flex;
   flex-direction: column;
 }

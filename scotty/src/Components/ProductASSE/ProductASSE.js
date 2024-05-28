@@ -1,10 +1,20 @@
 import React from 'react';
+import banniere from "../../Design/Visuel/Vert Preview produit.png"
+import './styles.sass'
 
 const ProductASSE = () => {
+
     return (
-        <section id="productasse" className="container">
-            
-        </section>
+        <div className="Product">
+            <div className='container'>
+                <div className='mainProduct'>
+                    <div className='title'></div>
+                </div>
+                <div className='productImage'>
+                    <img src={banniere} alt="Bannière d'accueil"/>
+                </div>
+            </div>
+        </div>
     );
 };
 

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="500" viewBox="0 0 500 500">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #3d68ac;
+      }
+    </style>
+  </defs>
+  <rect class="cls-1" x="157" y="217" width="186" height="66" rx="33" ry="33"/>
+</svg>

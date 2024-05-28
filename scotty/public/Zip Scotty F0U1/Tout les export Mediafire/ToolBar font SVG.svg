@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1078" height="500" viewBox="0 0 1078 500">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #f7f7f6;
+        opacity: 0.91;
+        filter: url(#filter);
+      }
+    </style>
+    <filter id="filter" x="87" y="168" width="898" height="169" filterUnits="userSpaceOnUse">
+      <feOffset result="offset" dy="16" in="SourceAlpha"/>
+      <feGaussianBlur result="blur" stdDeviation="4.583"/>
+      <feFlood result="flood" flood-opacity="0.24"/>
+      <feComposite result="composite" operator="in" in2="blur"/>
+      <feBlend result="blend" in="SourceGraphic"/>
+    </filter>
+  </defs>
+  <rect class="cls-1" x="107" y="172" width="857" height="128" rx="37" ry="37"/>
+</svg>
