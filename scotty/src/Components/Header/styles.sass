@@ -36,12 +36,14 @@
                 .bookShadow
                     position: relative
                     bottom: 50px
+                    z-index: -1
             .navigationHeader
                 display: flex
                 align-self: center
                 flex-direction: row
                 width: 60%
                 height: 70px
+                z-index: 1
                 .navigationContainer
                     background-color: #f7f7f6
                     display: flex
@@ -64,6 +66,8 @@
                         padding: 14px 10px 14px 10px
                         border-radius: 30px
                         cursor: pointer
+                        font-family: "Poppins Regular"
+                        font-size: 14px
                         &:hover
                             background-color: #00acad
                         

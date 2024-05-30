@@ -17,15 +17,16 @@ const Contact = () => {
                     <div className='description'>Les Editions Scotty, du nom du héros du film « Vertigo » d’Alfred Hitchcock, publient des livres dans le domaine de la culture, des loisirs et du divertissement. Nous privilégions l’histoire, la trajectoire humaine et la dimension affective.</div>
                     <div className='barSeparation' />
                     <div className='address'>
-                        <p>144 avenue Charlesde Gaulles, 92200 Neuilly-sur-Seine</p>
+                        <p>🏠 144 avenue Charles de Gaulle, 92200 Neuilly-sur-Seine</p>
                     </div>
                     <div className='reseau'>
-                        <div>
+                        <div onClick={() => console.log("Mail")}>
                             <img src={mail} alt='mail'/>
                         </div>
-                        <div>
+                        <div onClick={() => console.log("X")}>
                             <img src={twitter} alt='x'/>
-                        </div><div>
+                        </div>
+                        <div onClick={() => console.log("Facebook")}>
                             <img src={facebook} alt='facebook'/>
                         </div>
                     </div>
