@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import banniere from "../../Design/Visuel/Banniere Home page.png"
 import book from "../../Design/Visuel/Livre qui vole PNG.png"
+import shadow from "../../Design/Visuel/ombre_svg.svg"
 import './styles.sass'
 
 const Header = () => {
@@ -41,6 +42,7 @@ const Header = () => {
                     <div className='title'>EDITIONS SCOTTY</div>
                     <div className='book'>
                         <img src={book} style={bookStyle} alt="Livre d'accueil"/>
+                        <img className='bookShadow' src={shadow} alt='ombre du livre'/>
                     </div>
                     <div className='navigationHeader'>
                         <div className='navigationContainer'>

@@ -8,7 +8,7 @@ const ProductASSE = () => {
         <div className="Product">
             <div className='container'>
                 <div className='mainProduct'>
-                    <div className='title'></div>
+                    <div className='title'>PLONGER AU CŒUR DU MYTHE.</div>
                 </div>
                 <div className='productImage'>
                     <img src={banniere} alt="Bannière d'accueil"/>
