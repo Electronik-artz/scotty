@@ -19,6 +19,13 @@
   font-size: normal;
 }
 
+@font-face {
+  font-family: 'Poppins Light';
+  src: url('Design/Font/Poppins-Light.ttf');
+  font-weight: normal;
+  font-size: normal;
+}
+
 
 body {
   margin: 0;

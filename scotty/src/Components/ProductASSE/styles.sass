@@ -8,11 +8,14 @@
         .productImage
             flex: 1
             max-width: 33.33%
+            overflow: hidden
             img
                 object-fit: cover
                 width: 100%
                 height: 100%
-
+                transition: 0.5s all ease-in-out
+                &:hover
+                    transform: scale(1.5)
         .mainProduct
             flex: 2
             display: flex
@@ -23,6 +26,44 @@
                 font-size: 100px
                 font-family: 'Scenarie Regular'
                 color: #000
+            .subtitle
+                font-family: 'Poppins Medium'
+            .bookInformation
+                display: flex
+                flex-direction: row
+                align-items: center
+                .bookInformationText
+                    display: flex
+                    align-items: center
+                    border: 1px solid
+                    max-height: 30px
+                    height: 100%
+                .bookInformationTextBlack
+                    display: flex
+                    align-items: center
+                    border: 1px solid
+                    border-color: #000
+                    max-height: 30px
+                    height: 100%
+                    background-color: #000
+                    color: #fff
+                img
+                    width: 24px
+            .barSeparation
+                border: 0.5px solid
+                width: 48%
+                margin-top: 16px
+                margin-bottom: 16px
+                border-color: #606060
+            .priceInformation
+                display: flex
+                flex-direction: row
+                align-items: center
+            .payButton
+                display: flex
+                background-color: #296ab0
+                color: #FFF
+
 
 
      

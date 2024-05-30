@@ -7,7 +7,9 @@ const Books = () => {
         <div className="books">
            <div className='container'>
                 <div className='booksList'>
-                    
+                    <div className='book'></div>
+                    <div className='book'></div>
+                    <div className='book'></div>
                 </div>
            </div>
         </div>

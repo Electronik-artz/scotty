@@ -1,5 +1,5 @@
 import React from 'react';
-import banniere from "../../Design/Visuel/visu qui somme nous.png"
+import banniere from "../../Design/Visuel/new visu qui somme nous.png"
 import logo from "../../Design/Visuel/Logo scotty.png"
 import mail from "../../Design/Visuel/Mail bouton Svg.svg"
 import twitter from "../../Design/Visuel/X bouton Svg.svg"
