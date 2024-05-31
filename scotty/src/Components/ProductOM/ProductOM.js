@@ -14,20 +14,26 @@ const ProductOM = () => {
                     <img src={banniere} alt="Bannière d'accueil"/>
                 </div>
                 <div className='mainProduct'>
-                    <div className='title'>LES 50 MEILLEURS JOUEURS DE L'OM</div>
-                    <div className='subtitle'>REVIVEZ UN SIECLE D'AMOUR FOOT !</div>
-                    <div className='bookInformation'>
-                        <div className='bookInformationText'><img src={author} alt='autheur'/>Fabrice LAMPERTI</div>
-                        <div className='bookInformationText'><img src={page} alt='autheur'/>250 Pages</div>
-                        <div className='bookInformationText'><img src={date} alt='autheur'/>Sortie : Décembre 2022</div>
+                    <div className='moreInfo'>
+                        <div className='text' style={{fontWeight: 'bold'}}>{"<"}</div>
+                        <div className='text'>En savoir plus</div>
                     </div>
-                    <div className='barSeparation' />
-                    <div className='bookInformation'>
-                        <div className='bookInformationTextBlack'>22 EUROS</div>
-                        <div className='bookInformationText'><img src={page} alt='autheur'/>6,80 Euros – Frais d'envoi</div>
-                    </div>
-                    <div className='payButton'>
-                        Ajouter ● 28,80 euros TTC 
+                    <div className='informationSection'>
+                        <div className='title'>LES 50 MEILLEURS JOUEURS DE L'OM</div>
+                        <div className='subtitle'>REVIVEZ UN SIECLE D'AMOUR FOOT !</div>
+                        <div className='bookInformation'>
+                            <div className='bookInformationText'><img src={author} alt='autheur'/>Fabrice LAMPERTI</div>
+                            <div className='bookInformationText'><img src={page} alt='autheur'/>250 Pages</div>
+                            <div className='bookInformationText'><img src={date} alt='autheur'/>Sortie : Décembre 2022</div>
+                        </div>
+                        <div className='barSeparation' />
+                        <div className='bookInformation'>
+                            <div className='bookInformationTextBlack'>22 EUROS</div>
+                            <div className='bookInformationText'><img src={page} alt='autheur'/>6,80 Euros – Frais d'envoi</div>
+                        </div>
+                        <div className='payButton'>
+                            Ajouter ● 28,80 euros TTC 
+                        </div>
                     </div>
                 </div>
             </div>
