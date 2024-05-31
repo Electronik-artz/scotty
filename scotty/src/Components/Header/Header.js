@@ -20,8 +20,8 @@ const Header = () => {
     useEffect(() => {
         const handleMouseMove = (event) => {
           const { clientX, clientY } = event;
-          const xOffset = (clientX / window.innerWidth - 0.5) * 10;
-          const yOffset = (clientY / window.innerHeight - 0.5) * 10;
+          const xOffset = (clientX / window.innerWidth - 0.5) * 30;
+          const yOffset = (clientY / window.innerHeight - 0.5) * 30;
           setBookOffset({ xOffset, yOffset });
         };
         window.addEventListener('mousemove', handleMouseMove);

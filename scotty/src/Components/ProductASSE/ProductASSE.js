@@ -3,7 +3,6 @@ import banniere from "../../Design/Visuel/Vert Preview produit.png"
 import author from "../../Design/Visuel/Icon ‚crivant.png"
 import page from "../../Design/Visuel/icon nompbre de page.png"
 import date from "../../Design/Visuel/books_1f4da.png"
-import arrow from "../../Design/Visuel/fleche Dans Elips SVG.svg"
 import './styles.sass'
 
 const ProductASSE = () => {
