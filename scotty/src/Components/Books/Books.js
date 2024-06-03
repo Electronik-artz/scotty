@@ -1,6 +1,7 @@
 import React from 'react';
 import asse from "../../Design/Visuel/Vert Preview produit.png"
 import om from "../../Design/Visuel/Bleu Preview produit.png"
+import psg from "../../Design/Visuel/bientotDispo.png"
 import './styles.sass'
 
 const Books = () => {
@@ -23,7 +24,9 @@ const Books = () => {
                         </div>
                         <img src={om} alt='ImageOM' />
                     </div>
-                    <div className='book'></div>
+                    <div className='book' style={{position: 'relative', top: '158px'}}>
+                        <img src={psg} alt='ImageOM' />
+                    </div>
                 </div>
            </div>
         </div>

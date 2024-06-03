@@ -10,14 +10,7 @@ const ProductOM = () => {
     return (
         <div className="Product">
             <div className='container'>
-                <div className='productImage'>
-                    <img src={banniere} alt="Bannière d'accueil"/>
-                </div>
                 <div className='mainProduct'>
-                    <div className='moreInfo'>
-                        <div className='text' style={{fontWeight: 'bold'}}>{"<"}</div>
-                        <div className='text'>En savoir plus</div>
-                    </div>
                     <div className='informationSection'>
                         <div className='title'>LES 50 MEILLEURS JOUEURS DE L'OM</div>
                         <div className='subtitle'>REVIVEZ UN SIECLE D'AMOUR FOOT !</div>
@@ -35,6 +28,13 @@ const ProductOM = () => {
                             Ajouter ● 28,80 euros TTC 
                         </div>
                     </div>
+                    <div className='moreInfo'>
+                        <div className='text'>En savoir plus</div>
+                        <div className='text' style={{fontWeight: 'bold'}}>{">"}</div>
+                    </div>
+                </div>
+                <div className='productImage'>
+                    <img src={banniere} alt="Bannière d'accueil"/>
                 </div>
             </div>
         </div>
