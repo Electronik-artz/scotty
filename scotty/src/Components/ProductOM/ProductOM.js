@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import banniere from "../../Design/Visuel/Bleu Preview produit.png"
+import banniere from "../../Design/Visuel/Photo produi 1 OM.png"
 import author from "../../Design/Visuel/Icon ‚crivant.png"
 import page from "../../Design/Visuel/icon nompbre de page.png"
 import date from "../../Design/Visuel/books_1f4da.png"

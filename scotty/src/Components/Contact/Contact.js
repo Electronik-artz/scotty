@@ -46,10 +46,6 @@ const Contact = () => {
                             <img src={facebook} alt='facebook'/>
                         </div>
                     </div>
-                    <div className='footerContact'>
-                        © 2024 Editions Scotty. Tous droits réservés.
-                        Conception graphique et développement : [notre nom]
-                    </div>
                 </div>
             </div>
         </div>

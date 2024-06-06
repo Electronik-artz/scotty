@@ -73,6 +73,14 @@ const Header = () => {
                             <div className='navigationButton' onClick={() => scrollToSection('qui-sommes-nous')}>Qui sommes nous ?</div>
                         </div>
                     </div>
+                    <div className='headerFooter'>
+                        <div className='headerFooterCopyright'>
+                            © 2024 Editions Scotty. Tous droits réservés.
+                        </div>
+                        <div className='headerFooterCredit'>
+                            Conception graphique et développement : [notre nom]
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
