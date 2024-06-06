@@ -1,40 +1,51 @@
-import React from 'react';
-import banniere from "../../Design/Visuel/banierreASSE.png"
-import author from "../../Design/Visuel/Icon ‚crivant.png"
-import page from "../../Design/Visuel/icon nompbre de page.png"
-import date from "../../Design/Visuel/books_1f4da.png"
-import './styles.sass'
+import React, { useState } from 'react';
+import banniere from "../../Design/Visuel/banierreASSE.png";
+import author from "../../Design/Visuel/Icon ‚crivant.png";
+import page from "../../Design/Visuel/icon nompbre de page.png";
+import date from "../../Design/Visuel/books_1f4da.png";
+import banniereInfo from "../../Design/Visuel/en savoir plus v5 ASSE.png";
+import './styles.sass';
 
 const ProductASSE = () => {
+    const [info, setInfo] = useState(false);
+
+    const showInfo = () => {
+        setInfo(!info);
+    };
+
+    const handleClick = () => {
+        window.location.href = 'https://www.sandbox.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=ZU582HB9BX6HL';
+    };
 
     return (
-        <div className="Product">
+        <div id='produit-asse' className="Product">
             <div className='container'>
                 <div className='mainProduct'>
                     <div className='informationSection'>
                         <div className='title'>LES 50 MEILLEURS JOUEURS DE L'ASSE</div>
                         <div className='subtitle'>PLONGEZ AU CŒUR DU MYTHE</div>
                         <div className='bookInformation'>
-                            <div className='bookInformationText'><img src={author} alt='autheur'/>Benjamin DANET</div>
-                            <div className='bookInformationText'><img src={page} alt='autheur'/>250 Pages</div>
-                            <div className='bookInformationText'><img src={date} alt='autheur'/>Sortie : Décembre 2022</div>
+                            <div className='bookInformationText'><img src={author} alt='autheur' />Benjamin DANET</div>
+                            <div className='bookInformationText'><img src={page} alt='autheur' />250 Pages</div>
+                            <div className='bookInformationText'><img src={date} alt='autheur' />Sortie : Décembre 2022</div>
                         </div>
                         <div className='barSeparation' />
                         <div className='bookInformation'>
                             <div className='bookInformationTextBlack'>22 EUROS</div>
-                            <div className='bookInformationText' style={{fontFamily: 'Poppins Light', fontWeight: 'bold'}}><img src={page} alt='autheur'/>6,80 Euros – Frais d'envoi</div>
+                            <div className='bookInformationText' style={{ fontFamily: 'Poppins Light', fontWeight: 'bold' }}><img src={page} alt='autheur' />6,80 Euros – Frais d'envoi</div>
                         </div>
-                        <div className='payButton'>
-                            Ajouter ● 28,80 euros TTC 
+                        <div className='payButton' onClick={() => handleClick()}>
+                            Ajouter ● 28,80 euros TTC
                         </div>
                     </div>
                     <div className='moreInfo'>
-                        <div className='text'>En savoir plus</div>
-                        <div className='text' style={{fontWeight: 'bold'}}>{">"}</div>
+                        <div className='text' onClick={showInfo}>En savoir plus</div>
+                        <div className='text' style={{ fontWeight: 'bold' }} onClick={showInfo}>{!info ? ">" : "X"}</div>
                     </div>
                 </div>
                 <div className='productImage'>
-                    <img src={banniere} alt="Bannière d'accueil"/>
+                    <img src={banniere} alt="Bannière d'accueil" className={!info ? '' : 'hidden'} />
+                    <img src={banniereInfo} alt="Bannière d'accueil" className={info ? '' : 'hidden'} />
                 </div>
             </div>
         </div>

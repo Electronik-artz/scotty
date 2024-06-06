@@ -1,11 +1,11 @@
 import React, { useState, useEffect } from 'react';
-import banniere from "../../Design/Visuel/Banniere Home page.png"
-import book from "../../Design/Visuel/Livre qui vole PNG.png"
-import shadow from "../../Design/Visuel/ombre_svg.svg"
-import arrow from "../../Design/Visuel/right-arrow.svg"
-import QaASSE from "../../Design/Visuel/Quick acces ASSE.png"
-import QaOM from "../../Design/Visuel/Quick acces OM.png"
-import './styles.sass'
+import banniere from "../../Design/Visuel/Banniere Home page.png";
+import book from "../../Design/Visuel/Livre qui vole PNG.png";
+import shadow from "../../Design/Visuel/ombre_svg.svg";
+import arrow from "../../Design/Visuel/right-arrow.svg";
+import QaASSE from "../../Design/Visuel/Quick acces ASSE.png";
+import QaOM from "../../Design/Visuel/Quick acces OM.png";
+import './styles.sass';
 
 const Header = () => {
 
@@ -18,22 +18,29 @@ const Header = () => {
 
     const bookStyle = {
         transform: `translate(${bookOffset.xOffset}px, ${bookOffset.yOffset}px)`
-      };
+    };
 
     useEffect(() => {
         const handleMouseMove = (event) => {
-          const { clientX, clientY } = event;
-          const xOffset = (clientX / window.innerWidth - 0.5) * 30;
-          const yOffset = (clientY / window.innerHeight - 0.5) * 30;
-          setBookOffset({ xOffset, yOffset });
+            const { clientX, clientY } = event;
+            const xOffset = (clientX / window.innerWidth - 0.5) * 30;
+            const yOffset = (clientY / window.innerHeight - 0.5) * 30;
+            setBookOffset({ xOffset, yOffset });
         };
         window.addEventListener('mousemove', handleMouseMove);
         window.addEventListener('resize', handleWindowSizeChange);
         return () => {
-        window.removeEventListener('mousemove', handleMouseMove);
-        window.removeEventListener('resize', handleWindowSizeChange);
+            window.removeEventListener('mousemove', handleMouseMove);
+            window.removeEventListener('resize', handleWindowSizeChange);
         };
     }, []);
+
+    const scrollToSection = (id) => {
+        const section = document.getElementById(id);
+        if (section) {
+            section.scrollIntoView({ behavior: 'smooth' });
+        }
+    };
 
     return (
         <div className="header">
@@ -43,8 +50,12 @@ const Header = () => {
                     <div className='quickAcces'>
                         <div className='quickAccesTitle'>Accès rapide <img className='quickAccesArrow' src={arrow} alt="fleche de l'acces rapide"/></div>
                         <div className='quickAccesImages'>
-                            <img src={QaASSE} alt="acces rapide ASSE"/>
-                            <img src={QaOM} alt="acces rapide OM"/>
+                            <div className='quickAccesImagesDiv' onClick={() => scrollToSection('produit-asse')}>
+                                <img src={QaASSE} alt="acces rapide ASSE"/>                                
+                            </div>
+                            <div className='quickAccesImagesDiv' onClick={() => scrollToSection('produit-om')}>
+                                <img src={QaOM} alt="acces rapide OM"/>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -56,9 +67,10 @@ const Header = () => {
                     </div>
                     <div className='navigationHeader'>
                         <div className='navigationContainer'>
-                            <div className='navigationButton' onClick={() => console.log("coucou")}>Nos Livres</div>
-                            <div className='navigationButton' onClick={() => console.log("coucou")}>Nos réseaux</div>
-                            <div className='navigationButton' onClick={() => console.log("coucou")}>Qui sommes nous ?</div>
+                            <div className='navigationButton' onClick={() => scrollToSection('nos-livres')}>Nos Livres</div>
+                            <div className='navigationButton' onClick={() => scrollToSection('presse')}>Presse</div>
+                            <div className='navigationButton' onClick={() => scrollToSection('nos-reseaux')}>Nos réseaux</div>
+                            <div className='navigationButton' onClick={() => scrollToSection('qui-sommes-nous')}>Qui sommes nous ?</div>
                         </div>
                     </div>
                 </div>
