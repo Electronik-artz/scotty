@@ -32,7 +32,6 @@ const Navbar = ({ threshold }) => {
             <div className="navigationBarContainer">
                 <div className="navigationBarButton" onClick={() => scrollToSection('nos-livres')}>Nos Livres</div>
                 <div className="navigationBarButton" onClick={() => scrollToSection('presse')}>Presse</div>
-                <div className="navigationBarButton" onClick={() => scrollToSection('nos-reseaux')}>Nos réseaux</div>
                 <div className="navigationBarButton" onClick={() => scrollToSection('qui-sommes-nous')}>Qui sommes nous ?</div>
             </div>
         </div>

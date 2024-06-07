@@ -74,7 +74,6 @@ const Header = () => {
                         <div className='navigationContainer'>
                             <div className='navigationButton' onClick={() => scrollToSection('nos-livres')}>Nos Livres</div>
                             <div className='navigationButton' onClick={() => scrollToSection('presse')}>Presse</div>
-                            <div className='navigationButton' onClick={() => scrollToSection('nos-reseaux')}>Nos réseaux</div>
                             <div className='navigationButton' onClick={() => scrollToSection('qui-sommes-nous')}>Qui sommes nous ?</div>
                         </div>
                     </div>

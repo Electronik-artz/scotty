@@ -3,7 +3,7 @@ import banniere from "../../Design/Visuel/Photo produi 1 OM.png"
 import author from "../../Design/Visuel/Icon ‚crivant.png"
 import page from "../../Design/Visuel/icon nompbre de page.png"
 import date from "../../Design/Visuel/books_1f4da.png"
-import banniereInfo from "../../Design/Visuel/en savoir plus v5 OM.png";
+import banniereInfo from "../../Design/Visuel/Om ENSAVPLUS v8.png";
 import { useIsMobile } from '../../utils'
 import './styles.sass'
 
@@ -38,8 +38,10 @@ const ProductOM = () => {
                             <div className='bookInformationTextBlack'>22 EUROS</div>
                             <div className='bookInformationText'><img src={page} alt='autheur'/>6,80 Euros – Frais d'envoi</div>
                         </div>
-                        <div className='payButton' onClick={() => handleClick()}>
-                            Ajouter ● 28,80 euros TTC 
+                        <div className='payButtonDiv'>
+                            <div className='payButton' onClick={() => handleClick()}>
+                                Ajouter ● 28,80 euros TTC
+                            </div>
                         </div>
                     </div>
                     {!isMobile &&

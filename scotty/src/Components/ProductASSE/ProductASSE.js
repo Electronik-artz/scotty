@@ -37,8 +37,10 @@ const ProductASSE = () => {
                             <div className='bookInformationTextBlack'>22 EUROS</div>
                             <div className='bookInformationText' style={{ fontFamily: 'Poppins Light', fontWeight: 'bold' }}><img src={page} alt='autheur' />6,80 Euros – Frais d'envoi</div>
                         </div>
-                        <div className='payButton' onClick={() => handleClick()}>
-                            Ajouter ● 28,80 euros TTC
+                        <div className='payButtonDiv'>
+                            <div className='payButton' onClick={() => handleClick()}>
+                                Ajouter ● 28,80 euros TTC
+                            </div>
                         </div>
                     </div>
                     {!isMobile &&

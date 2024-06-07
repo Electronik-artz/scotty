@@ -11,10 +11,14 @@
     opacity: 0
     transition: opacity 0.3s ease-in-out
     visibility: hidden
-
     &.visible
         opacity: 1
         visibility: visible
+    @media screen and ( max-width: 425px )
+        width: 100%
+        margin: 0
+        margin-top: 12px
+        justify-content: center
 
 .navigationBarContainer
     background-color: #f7f7f6
@@ -25,6 +29,9 @@
     box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.2)
     border-radius: 25px
     flex-direction: row
+    @media screen and ( max-width: 425px )
+        width: 90%
+        justify-content: center
 
 .navigationBarButton
     display: flex
@@ -46,4 +53,6 @@
         background-color: #00acad
     @media screen and ( max-width: 425px )
         justify-content: space-around
-        width: 40px
+        width: 50px
+        font-size: 12px
+        padding: 16px 10px 16px 10px

@@ -5,6 +5,7 @@ import psg from "../../Design/Visuel/nosLivrePSG.png"
 import asseHover from "../../Design/Visuel/nosLivreASSEHover.png"
 import omHover from "../../Design/Visuel/nosLivreOMHover.png"
 import shadow from "../../Design/Visuel/ombreBooksSection.svg"
+import { useIsMobile } from '../../utils'
 import './styles.sass'
 
 const Books = () => {
@@ -35,6 +36,8 @@ const Books = () => {
             section.scrollIntoView({ behavior: 'smooth' });
         }
     };
+
+    const isMobile = useIsMobile();
 
     return (
         <div id='nos-livres' className="books">
@@ -70,7 +73,7 @@ const Books = () => {
                             <img src={shadow} alt='ombre' />
                         </div>
                     </div>
-                    <div className='book' style={{position: 'relative', top: '122px'}}>
+                    <div className='book' style={!isMobile ? {position: 'relative', top: '122px'} : {}}>
                         <img src={psg} alt='ImageOM' />
                         <div className='ombre'>
                             <img src={shadow} alt='ombre' />

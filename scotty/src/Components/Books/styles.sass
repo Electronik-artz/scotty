@@ -2,6 +2,8 @@
     display: flex
     width: 100%
     height: 100%
+    @media screen and ( max-width: 1024px ) 
+        padding-top: 70px
     .container
         display: flex
         width: 100%
@@ -10,11 +12,12 @@
         align-items: center
         .booksList
             display: flex
-            flex-direction: row
+            flex-direction: column
+            align-items: center
             justify-content: space-around
             padding-bottom: 164px
-            @media screen and ( max-width: 425px )  
-                flex-direction: column
+            @media screen and ( min-width: 1260px )  
+                flex-direction: row
             .book
                 width: 366px
                 height: 450px
@@ -22,6 +25,14 @@
                 cursor: pointer
                 @media screen and ( max-width: 425px )
                     margin: 0px
+                    width: 90%
+                    height: 100%
+                    padding-bottom: 18px
+                @media screen and ( max-width: 1024px )
+                    margin: 0px
+                    width: 366px
+                    height: 100%
+                    padding-bottom: 18px
                 .bookName
                     display: flex
                     flex-direction: column
