@@ -30,7 +30,7 @@ import img25 from '../../Design/Photo carouselle/IMG-20221226-WA0000.jpg';
 import img26 from '../../Design/Photo carouselle/IMG-20221226-WA0007.jpg';
 import img27 from '../../Design/Photo carouselle/Jérémie Janot librairie.webp';
 import img28 from '../../Design/Photo carouselle/La Montagne.JPG';
-
+import img29 from '../../Design/Photo carouselle/Lamperti La Provence 070624.png';
 // Ajoutez toutes les autres images
 
 export default [
@@ -62,5 +62,6 @@ export default [
     img26,
     img27,
     img28,
+    img29,
     // Ajoutez toutes les autres images ici
 ];
