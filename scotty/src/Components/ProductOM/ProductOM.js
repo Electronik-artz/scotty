@@ -4,6 +4,7 @@ import author from "../../Design/Visuel/Icon ‚crivant.png"
 import page from "../../Design/Visuel/icon nompbre de page.png"
 import date from "../../Design/Visuel/books_1f4da.png"
 import banniereInfo from "../../Design/Visuel/en savoir plus v5 OM.png";
+import { useIsMobile } from '../../utils'
 import './styles.sass'
 
 const ProductOM = () => {
@@ -14,6 +15,12 @@ const ProductOM = () => {
         setInfo(!info);
     };
 
+    const handleClick = () => {
+        window.location.href = 'https://www.paypal.com/ncp/payment/T5CEXQ6KNMXH6';
+    };
+
+    const isMobile = useIsMobile();
+    
     return (
         <div id='produit-om' className="Product">
             <div className='container'>
@@ -31,19 +38,23 @@ const ProductOM = () => {
                             <div className='bookInformationTextBlack'>22 EUROS</div>
                             <div className='bookInformationText'><img src={page} alt='autheur'/>6,80 Euros – Frais d'envoi</div>
                         </div>
-                        <div className='payButton'>
+                        <div className='payButton' onClick={() => handleClick()}>
                             Ajouter ● 28,80 euros TTC 
                         </div>
                     </div>
-                    <div className='moreInfo'>
-                        <div className='text' onClick={showInfo}>En savoir plus</div>
-                        <div className='text' style={{ fontWeight: 'bold' }} onClick={showInfo}>{!info ? ">" : "X"}</div>
+                    {!isMobile &&
+                        <div className='moreInfo'>
+                            <div className='text' onClick={showInfo}>En savoir plus</div>
+                            <div className='text' style={{ fontWeight: 'bold' }} onClick={showInfo}>{!info ? ">" : "X"}</div>
+                        </div>
+                    }
+                </div>
+                {!isMobile &&
+                    <div className='productImage'>
+                        <img src={banniere} alt="Bannière d'accueil" className={!info ? '' : 'hidden'} />
+                        <img src={banniereInfo} alt="Bannière d'accueil" className={info ? '' : 'hidden'} />
                     </div>
-                </div>
-                <div className='productImage'>
-                    <img src={banniere} alt="Bannière d'accueil" className={!info ? '' : 'hidden'} />
-                    <img src={banniereInfo} alt="Bannière d'accueil" className={info ? '' : 'hidden'} />
-                </div>
+                }
             </div>
         </div>
     );

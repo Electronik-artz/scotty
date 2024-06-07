@@ -11,7 +11,7 @@ import './App.css';
 function App() {
     return (
         <div className="App">
-            <NavBar threshold={900} />
+            <NavBar threshold={850} />
             <Header />
             <Books />
             <ProductASSE />

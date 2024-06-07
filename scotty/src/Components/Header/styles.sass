@@ -52,6 +52,9 @@
             padding: 26px
             flex-direction: column
             max-width: 66.66%
+            @media screen and ( max-width: 425px ) 
+                max-width: 100%
+                padding: 0px
             .title
                 padding-top: 20px
                 font-size: 220px
@@ -61,6 +64,8 @@
                 letter-spacing: -5px
                 @media screen and ( min-width: 1791px )
                     font-size: 240px
+                @media screen and ( max-width: 425px )  
+                     font-size: 40px
             .book
                 position: relative
                 bottom: 120px
@@ -69,8 +74,13 @@
                 margin-bottom: 64px
                 @media screen and ( min-width: 1791px )
                     left: 250px
+                @media screen and ( max-width: 425px )
+                    left: 0px
+                    bottom: 0px
                 img
                     max-width: 756px
+                    @media screen and ( max-width: 425px )  
+                        max-width: 100px
                 .bookShadow
                     position: relative
                     bottom: 50px
@@ -82,6 +92,8 @@
                 width: 60%
                 height: 70px
                 z-index: 1
+                @media screen and ( max-width: 425px )  
+                    width: 100%
                 .navigationContainer
                     background-color: #f7f7f6
                     display: flex
@@ -115,8 +127,8 @@
                 width: 28%
                 text-align: center
                 right: 0
-                .headerFooterCopyright
-                .headerFooterCredit
+                @media screen and ( max-width: 425px )
+                    position: relative
                         
                 
                 

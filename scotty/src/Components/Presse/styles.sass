@@ -19,6 +19,8 @@
             flex-direction: column
             max-width: 66.66%
             justify-content: center
+            @media screen and ( max-width: 425px )
+                padding: 0px
             .title
                 padding-top: 80px
                 font-size: 100px
@@ -44,6 +46,8 @@
                 object-fit: contain
                 @media screen and ( min-width: 1791px )
                     max-width: 1000px
+                @media screen and ( max-width: 425px )
+                    max-width: 350px
                 .custom-button
                     background-color: #296ab0
                     height: 50px
@@ -57,3 +61,11 @@
                     justify-content: center
                     &:hover
                         background-color: #00acad
+                    @media screen and ( max-width: 425px )
+                        max-width: 50px
+
+                .audio
+                    display: flex
+                    justify-content: center
+                    align-items: center
+                    height: 40%
