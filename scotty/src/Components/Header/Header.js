@@ -45,6 +45,16 @@ const Header = () => {
 
     const isMobile = useIsMobile();
 
+    const textToCopy = "boumkertv@gmail.com"
+
+    const copyMail = () => {
+        navigator.clipboard.writeText(textToCopy).then(() => {
+          alert("Pour tous vos projets graphiques et de développement,\nn'hésitez pas à prendre contact par mail. \n\nboumkertv@gmail.com\na bien été copiée dans le presse-papiers !");
+        }).catch(err => {
+          console.error('Erreur lors de la copie du texte : ', err);
+        });
+      };
+
     return (
         <div className="header">
             <div className='container'>
@@ -77,12 +87,12 @@ const Header = () => {
                             <div className='navigationButton' onClick={() => scrollToSection('qui-sommes-nous')}>Qui sommes nous ?</div>
                         </div>
                     </div>
-                    <div className='headerFooter'>
+                    <div className='headerFooter' onClick={() => copyMail()}>
                         <div className='headerFooterCopyright'>
                             © 2024 Editions Scotty. Tous droits réservés.
                         </div>
                         <div className='headerFooterCredit'>
-                            Conception graphique et développement : [notre nom]
+                            Conception graphique et développement : Boumker
                         </div>
                     </div>
                 </div>
