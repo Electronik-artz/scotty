@@ -61,7 +61,7 @@ const Books = () => {
                     <div className='book' onClick={() => scrollToSection('produit-om')}>
                         <div className='bookName'>
                             <div className='title'>LES 50 MEILLEURS JOUEURS DE L'OM</div>
-                            <div className='subtitle'>REVIVEZ UN SIECLE D'AMOUR FOOT !</div>
+                            <div className='subtitle'>REVIVEZ UN SIECLE D'AMOUR FOOT</div>
                         </div>
                         <img 
                             src={currentImage.om} 

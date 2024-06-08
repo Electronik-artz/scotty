@@ -29,8 +29,10 @@ const Presse = () => {
         <div id='presse' className="Presse">
             <div className='container'>
                 <div className='mainPresse'>
-                    <div className='title'>PRESSE</div>
-                    <div className='subtitle'>VU, LU, ENTENDU</div>
+                    <div className='presseInformation'>
+                        <div className='title'>PRESSE</div>
+                        <div className='subtitle'>VU, LU, ENTENDU</div>
+                    </div>
                     {!isMobile ?
                         <div className='carousel'>
                             <Carousel 

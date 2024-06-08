@@ -26,6 +26,20 @@
   font-size: normal;
 }
 
+@font-face {
+  font-family: 'Poppins Bold Italic';
+  src: url('Design/Font/Poppins-BoldItalic.ttf');
+  font-weight: normal;
+  font-size: normal;
+}
+
+@font-face {
+  font-family: 'Poppins Medium Italic';
+  src: url('Design/Font/Poppins-MediumItalic.ttf');
+  font-weight: normal;
+  font-size: normal;
+}
+
 
 body {
   margin: 0;

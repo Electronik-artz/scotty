@@ -3,6 +3,7 @@ import banniere from "../../Design/Visuel/Photo produi 1 ASSE.png";
 import author from "../../Design/Visuel/Icon ‚crivant.png";
 import page from "../../Design/Visuel/icon nompbre de page.png";
 import date from "../../Design/Visuel/books_1f4da.png";
+import box from "../../Design/Visuel/Icon frais denvoie.png";
 import banniereInfo from "../../Design/Visuel/en savoir plus v5 ASSE.png";
 import { useIsMobile } from '../../utils'
 import './styles.sass';
@@ -29,13 +30,13 @@ const ProductASSE = () => {
                         <div className='subtitle'>PLONGEZ AU CŒUR DU MYTHE</div>
                         <div className='bookInformation'>
                             <div className='bookInformationText'><img src={author} alt='autheur' />Benjamin DANET</div>
-                            <div className='bookInformationText'><img src={page} alt='autheur' />250 Pages</div>
+                            <div className='bookInformationText'><img src={page} alt='autheur' />250 pages</div>
                             <div className='bookInformationText'><img src={date} alt='autheur' />Sortie : Décembre 2022</div>
                         </div>
                         <div className='barSeparation' />
                         <div className='bookInformation'>
-                            <div className='bookInformationTextBlack'>22 EUROS</div>
-                            <div className='bookInformationText' style={{ fontFamily: 'Poppins Light', fontWeight: 'bold' }}><img src={page} alt='autheur' />6,80 Euros – Frais d'envoi</div>
+                            <div className='bookInformationTextBlack'>22 euros</div>
+                            <div className='bookInformationText' style={{ fontFamily: 'Poppins Light', fontWeight: 'bold' }}><img src={box} alt='autheur' />6,80 euros – Frais d'envoi</div>
                         </div>
                         <div className='payButtonDiv'>
                             <div className='payButton' onClick={() => handleClick()}>
@@ -52,7 +53,7 @@ const ProductASSE = () => {
                 </div>
                 {!isMobile &&
                     <div className='productImage'>
-                        <img src={banniere} alt="Bannière d'accueil" className={!info ? '' : 'hidden'} />
+                        <img src={banniere} alt="Bannière d'accueil" className={!info ? '' : 'hidden'} style={{objectFit: 'cover', objectPosition: 'center'}}/>
                         <img src={banniereInfo} alt="Bannière d'accueil" className={info ? '' : 'hidden'} />
                     </div>
                 }

@@ -14,6 +14,11 @@
             max-width: 33.33%
             overflow: hidden
             position: relative
+            height: 100%
+            @media screen and ( min-width: 1700px )
+                max-width: 30%
+                display: flex
+                justify-content: end
             img
                 position: absolute
                 top: 0
@@ -39,18 +44,20 @@
                 flex: 2
                 max-width: 70%
                 justify-content: center
-                margin-right: 30px
+                margin-left: 30px
                 .title
                     font-size: 100px
                     font-family: 'Scenarie Regular'
                     color: #000
+                    line-height: 80px
                     @media screen and ( max-width: 425px )
                         font-size: 50px
                 .subtitle
                     font-family: 'Poppins Medium'
                     font-size: 30px
                     color: #000
-                    margin-bottom: 12px
+                    margin-bottom: 35px
+                    line-height: 10px
                     @media screen and ( max-width: 425px )
                         font-size: 20px
                 .bookInformation
@@ -70,6 +77,8 @@
                         margin-right: 12px
                         @media screen and ( max-width: 425px )
                             margin: 6px
+                        img
+                            padding-right: 6px
                     .bookInformationTextBlack
                         display: flex
                         align-items: center
@@ -89,6 +98,8 @@
                     margin-top: 16px
                     margin-bottom: 16px
                     border-color: #606060
+                    max-width: 592px
+                    width: 100%
                 .payButtonDiv
                     display: flex
                     @media screen and ( max-width: 425px )
@@ -111,6 +122,7 @@
                 max-width: 30%
                 align-items: center
                 justify-content: center
+                padding-right: 11px
                 .text
                     background-color: #296ab0
                     color: #FFF

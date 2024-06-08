@@ -30,7 +30,9 @@ const Contact = () => {
                 <div className='mainContact'>
                     <img className='logo' src={logo} alt='logo editions scotty' />
                     <div className='title'>EDITIONS SCOTTY</div>
-                    <div className='description'>Les Editions Scotty, du nom du héros du film Vertigo d’Alfred Hitchcock, publient des livres dans le domaine de la culture, des loisirs et du divertissement. Nous privilégions l’histoire, la trajectoire humaine et la dimension affective.</div>
+                    <div className='blocDescription'>
+                        <div className='description'><div className='firstLine'>Les Editions Scotty, du nom du héros du film<div className='vertigo'>Vertigo</div>d’Alfred Hitchcock,</div>publient des livres dans le domaine de la culture, des loisirs et du divertissement. Nous privilégions l’histoire, la trajectoire humaine et la dimension affective.</div>
+                    </div>
                     <div className='barSeparation' />
                     <div className='address'>
                         <p>🏠 144 avenue Charles de Gaulle, 92200 Neuilly-sur-Seine</p>
