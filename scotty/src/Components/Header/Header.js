@@ -3,8 +3,8 @@ import banniere from "../../Design/Visuel/Banniere Home page.png";
 import book from "../../Design/Visuel/Livre qui vole PNG.png";
 import shadow from "../../Design/Visuel/ombre_svg.svg";
 import arrow from "../../Design/Visuel/right-arrow.svg";
-import QaASSE from "../../Design/Visuel/Quick acces ASSE.png";
-import QaOM from "../../Design/Visuel/Quick acces OM.png";
+import QaASSE from "../../Design/Visuel/QAAsse.png";
+import QaOM from "../../Design/Visuel/om accers rapide.png";
 import { useIsMobile } from '../../utils'
 import './styles.sass';
 
@@ -54,10 +54,10 @@ const Header = () => {
                         <div className='quickAcces'>
                             <div className='quickAccesTitle'>Accès rapide <img className='quickAccesArrow' src={arrow} alt="fleche de l'acces rapide"/></div>
                             <div className='quickAccesImages'>
-                                <div className='quickAccesImagesDiv' onClick={() => scrollToSection('produit-asse')}>
+                                <div className='quickAccesImagesDivLeft' onClick={() => scrollToSection('produit-asse')}>
                                     <img src={QaASSE} alt="acces rapide ASSE"/>                                
                                 </div>
-                                <div className='quickAccesImagesDiv' onClick={() => scrollToSection('produit-om')}>
+                                <div className='quickAccesImagesDivRight' onClick={() => scrollToSection('produit-om')}>
                                     <img src={QaOM} alt="acces rapide OM"/>
                                 </div>
                             </div>

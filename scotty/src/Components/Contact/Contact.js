@@ -1,8 +1,8 @@
 import React from 'react';
 import logo from "../../Design/Visuel/Nouveau projet (1).svg"
-import mail from "../../Design/Visuel/Mail bouton Svg.svg"
-import twitter from "../../Design/Visuel/X bouton Svg.svg"
-import facebook from "../../Design/Visuel/fb bouton Svg.svg"
+import mail from "../../Design/Visuel/mail New.png"
+import twitter from "../../Design/Visuel/X New.png"
+import facebook from "../../Design/Visuel/fb New.png"
 import './styles.sass'
 
 const Contact = () => {

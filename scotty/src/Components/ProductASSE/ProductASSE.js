@@ -36,7 +36,7 @@ const ProductASSE = () => {
                         <div className='barSeparation' />
                         <div className='bookInformation'>
                             <div className='bookInformationTextBlack'>22 euros</div>
-                            <div className='bookInformationText' style={{ fontFamily: 'Poppins Light', fontWeight: 'bold' }}><img src={box} alt='autheur' />6,80 euros – Frais d'envoi</div>
+                            <div className='bookInformationText' style={{ fontWeight: '500' }}><img src={box} alt='autheur' />6,80 euros – Frais d'envoi</div>
                         </div>
                         <div className='payButtonDiv'>
                             <div className='payButton' onClick={() => handleClick()}>
@@ -47,7 +47,7 @@ const ProductASSE = () => {
                     {!isMobile &&
                         <div className='moreInfo'>
                             <div className='text' onClick={showInfo}>En savoir plus</div>
-                            <div className='text' style={{ fontWeight: 'bold' }} onClick={showInfo}>{!info ? ">" : "X"}</div>
+                            <div className='text' style={{ fontWeight: 'bold', width: '23px' }} onClick={showInfo}>{!info ? ">" : "X"}</div>
                         </div>
                     }
                 </div>

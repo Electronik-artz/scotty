@@ -28,7 +28,7 @@ const ProductOM = () => {
                 <div className='mainProduct'>
                     <div className='informationSection'>
                         <div className='title'>LES 50 MEILLEURS JOUEURS DE L'OM</div>
-                        <div className='subtitle'>REVIVEZ UN SIECLE D'AMOUR FOOT !</div>
+                        <div className='subtitle'>REVIVEZ UN SIECLE D'AMOUR FOOT</div>
                         <div className='bookInformation'>
                             <div className='bookInformationText'><img src={author} alt='autheur'/>Fabrice LAMPERTI</div>
                             <div className='bookInformationText'><img src={page} alt='autheur'/>250 pages</div>
@@ -37,7 +37,7 @@ const ProductOM = () => {
                         <div className='barSeparationOm' />
                         <div className='bookInformation'>
                             <div className='bookInformationTextBlack'>22 euros</div>
-                            <div className='bookInformationText'><img src={box} alt='autheur'/>6,80 euros – Frais d'envoi</div>
+                            <div className='bookInformationText' style={{ fontWeight: '500' }}><img src={box} alt='autheur'/>6,80 euros – Frais d'envoi</div>
                         </div>
                         <div className='payButtonDiv'>
                             <div className='payButton' onClick={() => handleClick()}>
@@ -48,7 +48,7 @@ const ProductOM = () => {
                     {!isMobile &&
                         <div className='moreInfo'>
                             <div className='text' onClick={showInfo}>En savoir plus</div>
-                            <div className='text' style={{ fontWeight: 'bold' }} onClick={showInfo}>{!info ? ">" : "X"}</div>
+                            <div className='text' style={{ fontWeight: 'bold', width: '23px' }} onClick={showInfo}>{!info ? ">" : "X"}</div>
                         </div>
                     }
                 </div>
