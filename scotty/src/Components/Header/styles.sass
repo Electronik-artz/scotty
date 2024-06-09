@@ -5,6 +5,8 @@
     .container
         display: flex
         width: 100%
+        @media screen and ( min-width: 1960px )
+            width: 92%
         .imageHeader
             flex: 1
             max-width: 33.33%
@@ -12,7 +14,9 @@
             .quickAcces
                 position: absolute
                 bottom: 0
-                margin: 12px
+                margin: 12px 12px 12px 12px
+                @media screen and ( min-width: 1960px ) 
+                    margin: 12px 12px 108px 12px
                 .quickAccesTitle
                     display: flex
                     align-items: center
@@ -61,7 +65,7 @@
             padding: 26px
             flex-direction: column
             max-width: 66.66%
-            @media screen and ( max-width: 425px ) 
+            @media screen and ( max-width: 430px ) 
                 max-width: 100%
                 padding: 0px
             .title
@@ -73,8 +77,10 @@
                 letter-spacing: -5px
                 @media screen and ( min-width: 1791px )
                     font-size: 240px
-                @media screen and ( max-width: 425px )  
-                     font-size: 138px
+                @media screen and ( max-width: 430px )  
+                    font-size: 138px
+                @media screen and ( min-width: 1960px ) 
+                    font-size: 370px
             .book
                 position: relative
                 bottom: 120px
@@ -82,7 +88,7 @@
                 max-height: 300px
                 @media screen and ( min-width: 1791px )
                     left: 250px
-                @media screen and ( max-width: 425px )
+                @media screen and ( max-width: 430px )
                     left: 0px
                     bottom: 0px
                     display: flex
@@ -97,15 +103,25 @@
                     align-items: flex-start
                     padding-top: 60px
                     margin-bottom: 0
+                @media screen and ( min-width: 1960px ) 
+                    max-height: 600px
+                    display: flex
+                    flex-direction: column
+                    max-width: 1000px
                 img
                     max-width: 756px
                     @media screen and ( max-width: 1024px )  
-                        width: 98%
+                        width: 96%
+                    @media screen and ( min-width: 1960px )
+                        max-width: 1000px
+                        max-height: 760px
+                        height: 100%
+                        width: 100%
                 .bookShadow
                     position: relative
                     bottom: 50px
                     z-index: -1
-                    @media screen and ( max-width: 425px )
+                    @media screen and ( max-width: 430px )
                         bottom: 0
             .navigationHeader
                 display: flex
@@ -116,10 +132,12 @@
                 z-index: 1
                 margin-bottom: 18px
                 max-width: 564px
-                @media screen and ( max-width: 425px )  
+                @media screen and ( max-width: 430px )  
                     width: 80%
                 @media screen and ( min-width: 1110px )
                     margin-top: 50px
+                @media screen and ( min-width: 1960px )
+                    margin-top: -72px
                 .navigationContainer
                     background-color: #f7f7f6
                     display: flex
@@ -146,7 +164,7 @@
                         font-size: 14px
                         &:hover
                             background-color: #00acad
-                        @media screen and ( max-width: 425px )
+                        @media screen and ( max-width: 430px )
                             width: 72px
                             font-size: 12px
             .headerFooter
@@ -158,10 +176,12 @@
                 font-family: 'Poppins Regular'
                 line-height: 14px
                 cursor: pointer
-                @media screen and ( max-width: 425px )
+                @media screen and ( max-width: 430px )
                     position: relative
                     padding-top: 70px
                     text-align: center
+                @media screen and ( min-width: 1960px ) 
+                    width: 100%
                 .headerFooterCredit
                     font-size: 12px
                         
