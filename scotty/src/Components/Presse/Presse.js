@@ -68,15 +68,15 @@ const Presse = () => {
                     </div>
                     <div className='carousel'>
                         <Carousel 
-                            showArrows={false} 
+                            showArrows={!isMobile} 
                             showThumbs={false} 
                             showStatus={false} 
                             showIndicators={true}
                             renderArrowPrev={(onClickHandler) =>
-                                <CustomPrevButton onClick={onClickHandler} handleMedia={handleMedia} />
+                                !isMobile && <CustomPrevButton onClick={onClickHandler} handleMedia={handleMedia} />
                             }
                             renderArrowNext={(onClickHandler) =>
-                                <CustomNextButton onClick={onClickHandler} handleMedia={handleMedia} />
+                                !isMobile && <CustomNextButton onClick={onClickHandler} handleMedia={handleMedia} />
                             }
                             onChange={handleMedia}
                         >
