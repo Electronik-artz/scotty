@@ -29,9 +29,11 @@
                 left: 0
                 width: 100%
                 height: 100%
-                transition: opacity 0.5s ease-in-out
+                transition: opacity 0.5s ease-in-out, transform 0.3s ease
             .hidden
                 opacity: 0
+            .banniereInfo.zoomed
+                transform: scale(1.5)
         .mainProduct
             flex: 2
             display: flex
@@ -154,3 +156,20 @@
     height: 0px
     margin-left: 60px
     display: flex
+
+.image-container
+    overflow: hidden
+    display: inline-block
+
+    img
+        transition: transform 0.3s ease
+
+    &.zoomed img
+        transform: scale(1.5)
+
+.productImage
+    .banniereInfo
+        transition: transform 0.3s ease
+
+    .banniereInfo.zoomed
+        transform: scale(1.5)

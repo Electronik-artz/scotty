@@ -5,11 +5,13 @@ import page from "../../Design/Visuel/icon nompbre de page.png";
 import date from "../../Design/Visuel/books_1f4da.png";
 import box from "../../Design/Visuel/Icon frais denvoie.png";
 import banniereInfo from "../../Design/Visuel/en savoir plus v5 ASSE.png";
-import { useIsMobile } from '../../utils'
+import { useIsMobile } from '../../utils';
 import './styles.sass';
 
 const ProductASSE = () => {
     const [info, setInfo] = useState(false);
+    const [isZoomed, setIsZoomed] = useState(false);
+    const [zoomPosition, setZoomPosition] = useState({ x: 0, y: 0 });
 
     const showInfo = () => {
         setInfo(!info);
@@ -20,6 +22,21 @@ const ProductASSE = () => {
     };
 
     const isMobile = useIsMobile();
+
+    const handleMouseEnter = () => {
+        setIsZoomed(true);
+    };
+
+    const handleMouseLeave = () => {
+        setIsZoomed(false);
+    };
+
+    const handleMouseMove = (e) => {
+        const rect = e.target.getBoundingClientRect();
+        const x = ((e.clientX - rect.left) / rect.width) * 100;
+        const y = ((e.clientY - rect.top) / rect.height) * 100;
+        setZoomPosition({ x, y });
+    };
 
     return (
         <div id='produit-asse' className="Product">
@@ -53,8 +70,23 @@ const ProductASSE = () => {
                 </div>
                 {!isMobile &&
                     <div className='productImage'>
-                        <img src={banniere} alt="Bannière d'accueil" className={!info ? '' : 'hidden'} style={{objectFit: 'cover', objectPosition: 'center'}}/>
-                        <img src={banniereInfo} alt="Bannière d'accueil" className={info ? '' : 'hidden'} />
+                        <img 
+                            src={banniere} 
+                            alt="Bannière d'accueil" 
+                            className={!info ? '' : 'hidden'} 
+                            style={{objectFit: 'cover', objectPosition: 'center'}}
+                        />
+                        <img 
+                            src={banniereInfo} 
+                            alt="Bannière d'accueil" 
+                            className={`banniereInfo ${info ? '' : 'hidden'} ${isZoomed ? 'zoomed' : ''}`} 
+                            onMouseEnter={handleMouseEnter} 
+                            onMouseLeave={handleMouseLeave} 
+                            onMouseMove={handleMouseMove}
+                            style={{
+                                transformOrigin: `${zoomPosition.x}% ${zoomPosition.y}%`
+                            }}
+                        />
                     </div>
                 }
             </div>

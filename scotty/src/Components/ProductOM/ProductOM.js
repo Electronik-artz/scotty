@@ -1,16 +1,17 @@
 import React, { useState } from 'react';
-import banniere from "../../Design/Visuel/Photo produi 1 OM.png"
-import author from "../../Design/Visuel/Icon ‚crivant.png"
-import page from "../../Design/Visuel/icon nompbre de page.png"
-import date from "../../Design/Visuel/books_1f4da.png"
+import banniere from "../../Design/Visuel/Photo produi 1 OM.png";
+import author from "../../Design/Visuel/Icon ‚crivant.png";
+import page from "../../Design/Visuel/icon nompbre de page.png";
+import date from "../../Design/Visuel/books_1f4da.png";
 import box from "../../Design/Visuel/Icon frais denvoie.png";
 import banniereInfo from "../../Design/Visuel/Om ENSAVPLUS v8.png";
-import { useIsMobile } from '../../utils'
-import './styles.sass'
+import { useIsMobile } from '../../utils';
+import './styles.sass';
 
 const ProductOM = () => {
-
     const [info, setInfo] = useState(false);
+    const [isZoomed, setIsZoomed] = useState(false);
+    const [zoomPosition, setZoomPosition] = useState({ x: 0, y: 0 });
 
     const showInfo = () => {
         setInfo(!info);
@@ -21,7 +22,22 @@ const ProductOM = () => {
     };
 
     const isMobile = useIsMobile();
-    
+
+    const handleMouseEnter = () => {
+        setIsZoomed(true);
+    };
+
+    const handleMouseLeave = () => {
+        setIsZoomed(false);
+    };
+
+    const handleMouseMove = (e) => {
+        const rect = e.target.getBoundingClientRect();
+        const x = ((e.clientX - rect.left) / rect.width) * 100;
+        const y = ((e.clientY - rect.top) / rect.height) * 100;
+        setZoomPosition({ x, y });
+    };
+
     return (
         <div id='produit-om' className="Product">
             <div className='container'>
@@ -54,8 +70,23 @@ const ProductOM = () => {
                 </div>
                 {!isMobile &&
                     <div className='productImage'>
-                        <img src={banniere} alt="Bannière d'accueil" className={!info ? '' : 'hidden'} style={{objectFit: 'cover', objectPosition: 'center'}}/>
-                        <img src={banniereInfo} alt="Bannière d'accueil" className={info ? '' : 'hidden'} />
+                        <img 
+                            src={banniere} 
+                            alt="Bannière d'accueil" 
+                            className={!info ? '' : 'hidden'} 
+                            style={{objectFit: 'cover', objectPosition: 'center'}}
+                        />
+                        <img 
+                            src={banniereInfo} 
+                            alt="Bannière d'accueil" 
+                            className={`banniereInfo ${info ? '' : 'hidden'} ${isZoomed ? 'zoomed' : ''}`} 
+                            onMouseEnter={handleMouseEnter} 
+                            onMouseLeave={handleMouseLeave} 
+                            onMouseMove={handleMouseMove}
+                            style={{
+                                transformOrigin: `${zoomPosition.x}% ${zoomPosition.y}%`
+                            }}
+                        />
                     </div>
                 }
             </div>
