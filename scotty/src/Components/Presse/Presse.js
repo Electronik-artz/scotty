@@ -2,6 +2,7 @@ import React, { useRef, useEffect } from 'react';
 import banniere from "../../Design/Visuel/ensamble de photo carré.png";
 import { Carousel } from 'react-responsive-carousel';
 import Player from '@vimeo/player';
+import YouTube from 'react-youtube';
 import "react-responsive-carousel/lib/styles/carousel.min.css";
 import './styles.sass';
 import { useIsMobile } from '../../utils';
@@ -19,19 +20,42 @@ const CustomNextButton = ({ onClick, handleMedia }) => (
     </div>
 );
 
-const videoId = "955672108";  // Remplacez par l'ID de votre vidéo Vimeo
+const vimeoVideoId1 = "955672108";
+const vimeoVideoId2 = "956839202";
+const vimeoVideoId3 = "956840620";
+const youtubeVideoId = "MLjgeZj-Ekw";
 const audioUrl1 = require("../../Design/Video carouselle/Benjamin Danet sur France Bleu Saint-Etienne 310123.mp3");
 const audioUrl2 = require("../../Design/Video carouselle/Danet Radio Activ 100223 8h00 (online-audio-converter.com).mp3");
 const audioUrl3 = require("../../Design/Video carouselle/Danet Radio Activ 100223 8h30 (online-audio-converter.com).mp3");
+const audioUrl4 = require("../../Design/Video carouselle/Lamperti-FB-Provence.mp3");
 
 const Presse = () => {
     const isMobile = useIsMobile();
-    const vimeoPlayerRef = useRef(null);
-    const audioRefs = [useRef(null), useRef(null), useRef(null)];
+    const vimeoPlayerRef1 = useRef(null);
+    const vimeoPlayerRef2 = useRef(null);
+    const vimeoPlayerRef3 = useRef(null);
+    const youtubePlayerRef = useRef(null);
+    const audioRefs = [useRef(null), useRef(null), useRef(null), useRef(null)];
 
     useEffect(() => {
-        vimeoPlayerRef.current = new Player('vimeo-player', {
-            id: videoId,
+        vimeoPlayerRef1.current = new Player('vimeo-player-1', {
+            id: vimeoVideoId1,
+            width: '100%',
+            height: '500px',
+            autoplay: false,
+            muted: false,
+        });
+
+        vimeoPlayerRef2.current = new Player('vimeo-player-2', {
+            id: vimeoVideoId2,
+            width: '100%',
+            height: '500px',
+            autoplay: false,
+            muted: false,
+        });
+
+        vimeoPlayerRef3.current = new Player('vimeo-player-3', {
+            id: vimeoVideoId3,
             width: '100%',
             height: '500px',
             autoplay: false,
@@ -39,23 +63,50 @@ const Presse = () => {
         });
 
         return () => {
-            if (vimeoPlayerRef.current) {
-                vimeoPlayerRef.current.unload();
+            if (vimeoPlayerRef1.current) {
+                vimeoPlayerRef1.current.unload();
+            }
+            if (vimeoPlayerRef2.current) {
+                vimeoPlayerRef2.current.unload();
+            }
+            if (vimeoPlayerRef3.current) {
+                vimeoPlayerRef3.current.unload();
             }
         };
     }, []);
 
     const handleMedia = () => {
-        if (vimeoPlayerRef.current) {
-            vimeoPlayerRef.current.pause().catch((error) => {
-                console.error("Error pausing Vimeo video:", error);
+        if (vimeoPlayerRef1.current) {
+            vimeoPlayerRef1.current.pause().catch((error) => {
+                console.error("Error pausing Vimeo video 1:", error);
             });
+        }
+        if (vimeoPlayerRef2.current) {
+            vimeoPlayerRef2.current.pause().catch((error) => {
+                console.error("Error pausing Vimeo video 2:", error);
+            });
+        }
+        if (vimeoPlayerRef3.current) {
+            vimeoPlayerRef3.current.pause().catch((error) => {
+                console.error("Error pausing Vimeo video 3:", error);
+            });
+        }
+        if (youtubePlayerRef.current && youtubePlayerRef.current.pauseVideo) {
+            youtubePlayerRef.current.pauseVideo();
         }
         audioRefs.forEach((ref) => {
             if (ref.current) {
                 ref.current.pause();
             }
         });
+    };
+
+    const onYouTubeReady = (event) => {
+        youtubePlayerRef.current = event.target;
+    };
+
+    const handleCarouselChange = () => {
+        handleMedia();
     };
 
     return (
@@ -78,10 +129,27 @@ const Presse = () => {
                             renderArrowNext={(onClickHandler) =>
                                 !isMobile && <CustomNextButton onClick={onClickHandler} handleMedia={handleMedia} />
                             }
-                            onChange={handleMedia}
+                            onChange={handleCarouselChange}
                         >
                             <div>
-                                <div id="vimeo-player" style={{ width: '100%', height: '500px' }}></div>
+                                <div id="vimeo-player-1" style={{ width: '100%', height: '500px' }}></div>
+                            </div>
+                            <div>
+                                <div id="vimeo-player-2" style={{ width: '100%', height: '500px' }}></div>
+                            </div>
+                            <div>
+                                <div id="vimeo-player-3" style={{ width: '100%', height: '500px' }}></div>
+                            </div>
+                            <div>
+                                <YouTube
+                                    videoId={youtubeVideoId}
+                                    opts={{
+                                        width: '100%',
+                                        height: '500px',
+                                        playerVars: { autoplay: 0, mute: 0 },
+                                    }}
+                                    onReady={onYouTubeReady}
+                                />
                             </div>
                             {images.map((src, index) => (
                                 <div key={index}>
@@ -103,6 +171,12 @@ const Presse = () => {
                             <div className='audio'>
                                 <audio ref={audioRefs[2]} controls>
                                     <source src={audioUrl3} type="audio/mp3" />
+                                    Your browser does not support the audio element.
+                                </audio>
+                            </div>
+                            <div className='audio'>
+                                <audio ref={audioRefs[3]} controls>
+                                    <source src={audioUrl4} type="audio/mp3" />
                                     Your browser does not support the audio element.
                                 </audio>
                             </div>

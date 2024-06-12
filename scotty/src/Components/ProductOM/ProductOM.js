@@ -4,7 +4,7 @@ import author from "../../Design/Visuel/Icon ‚crivant.png";
 import page from "../../Design/Visuel/icon nompbre de page.png";
 import date from "../../Design/Visuel/books_1f4da.png";
 import box from "../../Design/Visuel/Icon frais denvoie.png";
-import banniereInfo from "../../Design/Visuel/Om ENSAVPLUS v8.png";
+import banniereInfo from "../../Design/Visuel/inshalla V Final.png";
 import { useIsMobile } from '../../utils';
 import './styles.sass';
 
