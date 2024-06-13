@@ -54,7 +54,7 @@ const ProductOM = () => {
                         <div className='barSeparationOm' />
                         <div className='bookInformation'>
                             <div className='bookInformationTextBlack'><del>22 euros</del></div>
-                            <div className='bookInformationTextBlack' style={{ fontWeight: '500' }}><img src={gift} alt='autheur' />18 euros - Spéciale fête de père</div>
+                            <div className='bookInformationTextBlack' style={{ fontWeight: '500' }}><img src={gift} alt='autheur' />18 euros - Spécial fête de père</div>
                             <div className='bookInformationText' style={{ fontWeight: '500' }}><img src={box} alt='autheur' />6,80 euros – Frais d'envoi</div>
                         </div>
                         <div className='payButtonDiv'>
