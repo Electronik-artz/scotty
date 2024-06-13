@@ -20,77 +20,51 @@ const CustomNextButton = ({ onClick, handleMedia }) => (
     </div>
 );
 
-const vimeoVideoId1 = "955672108";
-const vimeoVideoId2 = "956839202";
-const vimeoVideoId3 = "956840620";
+const vimeoVideoIds = ["955672108", "956839202", "956840620"];
 const youtubeVideoId = "MLjgeZj-Ekw";
-const audioUrl1 = require("../../Design/Video carouselle/Benjamin Danet sur France Bleu Saint-Etienne 310123.mp3");
-const audioUrl2 = require("../../Design/Video carouselle/Danet Radio Activ 100223 8h00 (online-audio-converter.com).mp3");
-const audioUrl3 = require("../../Design/Video carouselle/Danet Radio Activ 100223 8h30 (online-audio-converter.com).mp3");
-const audioUrl4 = require("../../Design/Video carouselle/Lamperti-FB-Provence.mp3");
+const audioUrls = [
+    require("../../Design/Video carouselle/Benjamin Danet sur France Bleu Saint-Etienne 310123.mp3"),
+    require("../../Design/Video carouselle/Danet Radio Activ 100223 8h00 (online-audio-converter.com).mp3"),
+    require("../../Design/Video carouselle/Danet Radio Activ 100223 8h30 (online-audio-converter.com).mp3"),
+    require("../../Design/Video carouselle/Lamperti-FB-Provence.mp3")
+];
 
 const Presse = () => {
     const isMobile = useIsMobile();
-    const vimeoPlayerRef1 = useRef(null);
-    const vimeoPlayerRef2 = useRef(null);
-    const vimeoPlayerRef3 = useRef(null);
+    const vimeoPlayerRefs = [useRef(null), useRef(null), useRef(null)];
     const youtubePlayerRef = useRef(null);
     const audioRefs = [useRef(null), useRef(null), useRef(null), useRef(null)];
 
     useEffect(() => {
-        vimeoPlayerRef1.current = new Player('vimeo-player-1', {
-            id: vimeoVideoId1,
-            width: '100%',
-            height: '500px',
-            autoplay: false,
-            muted: false,
-        });
-
-        vimeoPlayerRef2.current = new Player('vimeo-player-2', {
-            id: vimeoVideoId2,
-            width: '100%',
-            height: '500px',
-            autoplay: false,
-            muted: false,
-        });
-
-        vimeoPlayerRef3.current = new Player('vimeo-player-3', {
-            id: vimeoVideoId3,
-            width: '100%',
-            height: '500px',
-            autoplay: false,
-            muted: false,
+        vimeoPlayerRefs.forEach((ref, index) => {
+            if (ref.current) {
+                ref.current = new Player(`vimeo-player-${index + 1}`, {
+                    id: vimeoVideoIds[index],
+                    width: '100%',
+                    height: '500px',
+                    autoplay: false,
+                    muted: false,
+                });
+            }
         });
 
         return () => {
-            if (vimeoPlayerRef1.current) {
-                vimeoPlayerRef1.current.unload();
-            }
-            if (vimeoPlayerRef2.current) {
-                vimeoPlayerRef2.current.unload();
-            }
-            if (vimeoPlayerRef3.current) {
-                vimeoPlayerRef3.current.unload();
-            }
+            vimeoPlayerRefs.forEach((ref) => {
+                if (ref.current) {
+                    ref.current.unload();
+                }
+            });
         };
     }, []);
 
     const handleMedia = () => {
-        if (vimeoPlayerRef1.current) {
-            vimeoPlayerRef1.current.pause().catch((error) => {
-                console.error("Error pausing Vimeo video 1:", error);
-            });
-        }
-        if (vimeoPlayerRef2.current) {
-            vimeoPlayerRef2.current.pause().catch((error) => {
-                console.error("Error pausing Vimeo video 2:", error);
-            });
-        }
-        if (vimeoPlayerRef3.current) {
-            vimeoPlayerRef3.current.pause().catch((error) => {
-                console.error("Error pausing Vimeo video 3:", error);
-            });
-        }
+        vimeoPlayerRefs.forEach((ref) => {
+            if (ref.current) {
+                ref.current.pause().catch((error) => {
+                    console.error(`Error pausing Vimeo video:`, error);
+                });
+            }
+        });
         if (youtubePlayerRef.current && youtubePlayerRef.current.pauseVideo) {
             youtubePlayerRef.current.pauseVideo();
         }
@@ -131,15 +105,11 @@ const Presse = () => {
                             }
                             onChange={handleCarouselChange}
                         >
-                            <div>
-                                <div id="vimeo-player-1" style={{ width: '100%', height: '500px' }}></div>
-                            </div>
-                            <div>
-                                <div id="vimeo-player-2" style={{ width: '100%', height: '500px' }}></div>
-                            </div>
-                            <div>
-                                <div id="vimeo-player-3" style={{ width: '100%', height: '500px' }}></div>
-                            </div>
+                            {vimeoVideoIds.map((id, index) => (
+                                <div key={id}>
+                                    <div id={`vimeo-player-${index + 1}`} style={{ width: '100%', height: '500px' }}></div>
+                                </div>
+                            ))}
                             <div>
                                 <YouTube
                                     videoId={youtubeVideoId}
@@ -151,35 +121,19 @@ const Presse = () => {
                                     onReady={onYouTubeReady}
                                 />
                             </div>
-                            {images.map((src, index) => (
+                            {images && images.map((src, index) => (
                                 <div key={index}>
                                     <img src={src} alt={`Image ${index + 1}`} />
                                 </div>
                             ))}
-                            <div className='audio'>
-                                <audio ref={audioRefs[0]} controls>
-                                    <source src={audioUrl1} type="audio/mp3" />
-                                    Your browser does not support the audio element.
-                                </audio>
-                            </div>
-                            <div className='audio'>
-                                <audio ref={audioRefs[1]} controls>
-                                    <source src={audioUrl2} type="audio/mp3" />
-                                    Your browser does not support the audio element.
-                                </audio>
-                            </div>
-                            <div className='audio'>
-                                <audio ref={audioRefs[2]} controls>
-                                    <source src={audioUrl3} type="audio/mp3" />
-                                    Your browser does not support the audio element.
-                                </audio>
-                            </div>
-                            <div className='audio'>
-                                <audio ref={audioRefs[3]} controls>
-                                    <source src={audioUrl4} type="audio/mp3" />
-                                    Your browser does not support the audio element.
-                                </audio>
-                            </div>
+                            {audioUrls.map((url, index) => (
+                                <div className='audio' key={index}>
+                                    <audio ref={audioRefs[index]} controls>
+                                        <source src={url} type="audio/mp3" />
+                                        Your browser does not support the audio element.
+                                    </audio>
+                                </div>
+                            ))}
                         </Carousel>
                     </div>
                 </div>

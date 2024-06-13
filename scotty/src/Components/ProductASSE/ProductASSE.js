@@ -4,6 +4,7 @@ import author from "../../Design/Visuel/Icon ‚crivant.png";
 import page from "../../Design/Visuel/icon nompbre de page.png";
 import date from "../../Design/Visuel/books_1f4da.png";
 import box from "../../Design/Visuel/Icon frais denvoie.png";
+import gift from "../../Design/Visuel/wrapped-gift_1f381.png";
 import banniereInfo from "../../Design/Visuel/en savoir plus v5 ASSE.png";
 import { useIsMobile } from '../../utils';
 import './styles.sass';
@@ -52,12 +53,13 @@ const ProductASSE = () => {
                         </div>
                         <div className='barSeparation' />
                         <div className='bookInformation'>
-                            <div className='bookInformationTextBlack'>22 euros</div>
+                            <div className='bookInformationTextBlack'><del>22 euros</del></div>
+                            <div className='bookInformationTextBlack' style={{ fontWeight: '500' }}><img src={gift} alt='autheur' />18 euros - Spéciale fête de père</div>
                             <div className='bookInformationText' style={{ fontWeight: '500' }}><img src={box} alt='autheur' />6,80 euros – Frais d'envoi</div>
                         </div>
                         <div className='payButtonDiv'>
                             <div className='payButton' onClick={() => handleClick()}>
-                                Ajouter ● 28,80 euros TTC
+                                Ajouter ● 24,80 euros TTC
                             </div>
                         </div>
                     </div>
