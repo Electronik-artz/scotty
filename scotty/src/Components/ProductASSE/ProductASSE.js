@@ -53,13 +53,13 @@ const ProductASSE = () => {
                         </div>
                         <div className='barSeparation' />
                         <div className='bookInformation'>
-                            <div className='bookInformationTextBlack'><del>22 euros</del></div>
-                            <div className='bookInformationTextBlack' style={{ fontWeight: '500' }}><img src={gift} alt='autheur' />18 euros - Spécial fête de père</div>
+                            <div className='bookInformationTextBlack'>22 euros</div>
+                            {/* <div className='bookInformationTextBlack' style={{ fontWeight: '500' }}><img src={gift} alt='autheur' />18 euros - Spécial fête des pères</div> */}
                             <div className='bookInformationText' style={{ fontWeight: '500' }}><img src={box} alt='autheur' />6,80 euros – Frais d'envoi</div>
                         </div>
                         <div className='payButtonDiv'>
                             <div className='payButton' onClick={() => handleClick()}>
-                                Ajouter ● 24,80 euros TTC
+                                Ajouter ● 28,80 euros TTC
                             </div>
                         </div>
                     </div>
