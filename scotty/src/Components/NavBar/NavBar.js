@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import './styles.sass'; // Assure-toi d'importer ton fichier de style CSS
+import './styles.sass';
 
 const Navbar = ({ threshold }) => {
     const [isVisible, setIsVisible] = useState(false);
