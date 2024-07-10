@@ -1,6 +1,3 @@
-// src/Design/Photo carouselle/images.js
-
-// Importez toutes vos images ici
 import img1 from '../../Design/new carouselle/dazfazf.png';
 import img2 from '../../Design/new carouselle/dfsgfdsg.png';
 import img3 from '../../Design/new carouselle/dsfgdsfg.png';
