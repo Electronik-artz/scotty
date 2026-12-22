@@ -6,7 +6,9 @@ const Navbar = ({ threshold }) => {
 
     useEffect(() => {
         const handleScroll = () => {
-            if (window.pageYOffset > threshold) {
+            const header = document.querySelector('.header');
+            const limit = header ? header.offsetHeight * 0.9 : threshold;
+            if (window.pageYOffset > limit) {
                 setIsVisible(true);
             } else {
                 setIsVisible(false);

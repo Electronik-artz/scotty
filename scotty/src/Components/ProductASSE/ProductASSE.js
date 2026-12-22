@@ -63,14 +63,12 @@ const ProductASSE = () => {
                             </div>
                         </div>
                     </div>
-                    {!isMobile &&
-                        <div className='moreInfo'>
-                            <div className='text' onClick={showInfo}>En savoir plus</div>
-                            <div className='text' style={{ fontWeight: 'bold', width: '23px' }} onClick={showInfo}>{!info ? ">" : "X"}</div>
-                        </div>
-                    }
+                    <div className='moreInfo'>
+                        <div className='text' onClick={showInfo}>En savoir plus</div>
+                        <div className='text' style={{ fontWeight: 'bold', width: '23px' }} onClick={showInfo}>{!info ? ">" : "X"}</div>
+                    </div>
                 </div>
-                {!isMobile &&
+                {(!isMobile || info) &&
                     <div className='productImage'>
                         <img 
                             src={banniere} 
@@ -81,7 +79,7 @@ const ProductASSE = () => {
                         <img 
                             src={banniereInfo} 
                             alt="Bannière d'accueil" 
-                            className={`banniereInfo ${info ? '' : 'hidden'} ${isZoomed ? 'zoomed' : ''}`} 
+                            className={`banniereInfo ${info ? '' : 'hidden'} ${isZoomed && !isMobile ? 'zoomed' : ''}`} 
                             onMouseEnter={handleMouseEnter} 
                             onMouseLeave={handleMouseLeave} 
                             onMouseMove={handleMouseMove}

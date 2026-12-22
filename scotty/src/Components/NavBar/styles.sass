@@ -1,10 +1,9 @@
 .navigationBar
     position: fixed
     top: 0
+    left: 0
     display: flex
-    align-self: flex-start
-    flex-direction: row
-    width: 60%
+    box-sizing: border-box
     height: 70px
     z-index: 100000
     margin: 12px
@@ -14,45 +13,46 @@
     &.visible
         opacity: 1
         visibility: visible
-    @media screen and ( max-width: 430px )
-        width: 100%
+    @media screen and ( max-width: 932px )
+        right: 0
+        height: auto
         margin: 0
-        margin-top: 12px
+        padding: 10px 12px
         justify-content: center
 
 .navigationBarContainer
+    box-sizing: border-box
     background-color: #f7f7f6
     display: flex
     align-items: center
-    justify-content: space-around
-    width: 70%
+    justify-content: center
+    gap: 14px
+    padding: 0 14px
     box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.2)
     border-radius: 25px
-    flex-direction: row
-    @media screen and ( max-width: 430px )
-        width: 90%
-        justify-content: center
+    @media screen and ( max-width: 932px )
+        width: 100%
+        max-width: 480px
+        gap: 6px
+        padding: 6px
 
 .navigationBarButton
     display: flex
-    background-color: #296ab0
-    max-height: 20px
-    text-align: center
-    height: 100%
-    width: 100%
-    color: #fff
+    flex: 1 1 auto
+    box-sizing: border-box
+    min-height: 44px
     align-items: center
     justify-content: center
-    padding: 14px 10px 14px 10px
+    padding: 0 20px
     border-radius: 30px
+    background-color: #296ab0
+    color: #fff
     cursor: pointer
     font-family: "Poppins Regular"
     font-size: 14px
-    margin: 12px
+    white-space: nowrap
     &:hover
         background-color: #00acad
-    @media screen and ( max-width: 430px )
-        justify-content: space-around
-        width: 50px
-        font-size: 12px
-        padding: 16px 10px 16px 10px
+    @media screen and ( max-width: 932px )
+        padding: 0 10px
+        font-size: clamp(11px, 3.4vw, 14px)

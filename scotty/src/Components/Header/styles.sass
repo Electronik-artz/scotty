@@ -1,146 +1,108 @@
 .header
     display: flex
     width: 100%
-    height: 100%
+    @media screen and ( min-width: 933px )
+        min-height: min(100vh, 75vw)
     .container
         display: flex
         width: 100%
-        @media screen and ( min-width: 1960px )
-            width: 92%
         .imageHeader
             flex: 1
             max-width: 33.33%
             position: relative
             img
+                position: absolute
+                inset: 0
                 object-fit: cover
                 width: 100%
                 height: 100%
 
         .mainHeader
             flex: 2
+            box-sizing: border-box
+            min-width: 0
             display: flex
             padding: 26px
             flex-direction: column
-            max-width: 66.66%
-            @media screen and ( max-width: 430px ) 
-                max-width: 100%
-                padding: 0px
+            @media screen and ( max-width: 932px )
+                padding: 16px 16px 24px
             .title
                 padding-top: 20px
-                font-size: 220px
+                font-size: min(15.3vw, 27px + 13.4vw, 370px)
                 color: #000
                 line-height: 0.72
                 font-family: 'Scenarie Regular'
-                letter-spacing: -5px
-                @media screen and ( min-width: 1791px )
-                    font-size: 240px
-                @media screen and ( max-width: 430px )  
-                    font-size: 138px
-                @media screen and ( min-width: 1960px ) 
-                    font-size: 370px
+                letter-spacing: -0.023em
+                @media screen and ( max-width: 932px )
+                    // "EDITIONS" occupe toute la largeur disponible
+                    font-size: min((100vw - 32px) / 2.75, 220px)
+                    width: min-content
+                    margin: 0 auto
+                    padding-top: 12px
             .book
-                position: relative
-                bottom: 250px
-                left: 80px
-                max-height: 300px
-                @media screen and ( min-width: 1791px )
-                    left: 250px
-                @media screen and ( max-width: 430px )
-                    left: 0px
-                    bottom: 0px
-                    display: flex
-                    flex-direction: column
-                    align-items: center
-                    padding-top: 60px
-                @media screen and ( max-width: 1024px ) 
-                    left: 0px
-                    bottom: 0px
-                    display: flex
-                    flex-direction: column
-                    align-items: flex-start
-                    padding-top: 60px
-                    margin-bottom: 0
-                @media screen and ( min-width: 1960px ) 
-                    max-height: 600px
-                    display: flex
-                    flex-direction: column
-                    max-width: 1000px
+                display: flex
+                flex-direction: column
+                width: 88%
+                max-width: 1300px
+                margin: max(-17.4vw, -420px) 0 0 9%
+                @media screen and ( max-width: 932px )
+                    width: 100%
+                    max-width: 600px
+                    margin: -74px auto 0
                 img
-                    max-width: 900px
-                    @media screen and ( max-width: 1024px )  
-                        width: 96%
-                    @media screen and ( min-width: 1960px )
-                        max-width: 1000px
-                        max-height: 760px
-                        height: 100%
-                        width: 100%
+                    width: 100%
+                    height: auto
                 .bookShadow
                     position: relative
-                    bottom: 50px
+                    margin-top: -5%
                     z-index: -1
-                    @media screen and ( max-width: 430px )
-                        bottom: 0
             .navigationHeader
                 display: flex
                 align-self: center
-                flex-direction: row
-                width: 60%
-                height: 70px
-                z-index: 1
-                margin-bottom: 18px
+                width: 100%
                 max-width: 564px
-                @media screen and ( max-width: 430px )  
-                    width: 80%
-                @media screen and ( min-width: 1110px )
-                    margin-top: 50px
-                @media screen and ( min-width: 1960px )
-                    margin-top: -72px
+                z-index: 1
+                margin: auto 0 18px
+                padding-top: 24px
                 .navigationContainer
+                    box-sizing: border-box
                     background-color: #f7f7f6
                     display: flex
                     justify-content: space-around
                     align-items: center
+                    gap: 14px
                     width: 100%
+                    padding: 12px 20px
                     box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.2)
                     border-radius: 25px
-                    flex-direction: row
+                    @media screen and ( max-width: 932px )
+                        gap: 6px
+                        padding: 8px
                     .navigationButton
                         display: flex
-                        background-color: #296ab0
-                        max-height: 20px
-                        text-align: center
-                        height: 100%
-                        width: 118px
-                        color: #fff
+                        flex: 1 1 auto
+                        box-sizing: border-box
+                        min-height: 46px
                         align-items: center
                         justify-content: center
-                        padding: 14px 10px 14px 10px
+                        padding: 0 10px
                         border-radius: 30px
+                        background-color: #296ab0
+                        color: #fff
                         cursor: pointer
                         font-family: "Poppins Regular"
-                        font-size: 14px
+                        font-size: clamp(11px, 3.4vw, 14px)
+                        white-space: nowrap
                         &:hover
                             background-color: #00acad
-                        @media screen and ( max-width: 430px )
-                            width: 72px
-                            font-size: 12px
             .headerFooter
-                display: flex
-                width: 100%
-                justify-content: flex-end
-                flex-direction: column
                 text-align: end
                 font-family: 'Poppins Regular'
-                line-height: 14px
+                line-height: 1.3
                 cursor: pointer
-                @media screen and ( max-width: 430px )
-                    position: relative
-                    padding-top: 70px
+                @media screen and ( max-width: 932px )
+                    padding-top: 16px
                     text-align: center
-                @media screen and ( min-width: 1960px ) 
-                    width: 100%
+                    font-size: 14px
                 .headerFooterCredit
                     font-size: 12px
-                        
-                
-                

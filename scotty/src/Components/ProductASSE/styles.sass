@@ -1,28 +1,29 @@
 .Product
     display: flex
     width: 100%
-    height: 100%
     margin-bottom: 12px
     margin-top: 12px
-    @media screen and ( max-width: 430px )
-        padding-top: 70px
+    @media screen and ( min-width: 933px )
+        min-height: min(100vh, 75vw)
     .container
         display: flex
         width: 100%
-        @media screen and ( max-width: 430px )
-            justify-content: center
-        @media screen and ( min-width: 1960px )
-            width: 92%
+        @media screen and ( max-width: 932px )
+            flex-direction: column
+            align-items: center
+            box-sizing: border-box
+            padding: 32px 16px
         .productImage
             flex: 1
             max-width: 33.33%
             overflow: hidden
             position: relative
-            height: 100%
-            @media screen and ( min-width: 1700px )
-                max-width: 30%
-                display: flex
-                justify-content: end
+            @media screen and ( max-width: 932px )
+                flex: none
+                width: 100%
+                max-width: 560px
+                margin-top: 24px
+                aspect-ratio: 630 / 1080
             img
                 position: absolute
                 top: 0
@@ -37,73 +38,71 @@
         .mainProduct
             flex: 2
             display: flex
-            padding: 26px
-            flex-direction: row
-            max-width: 66.66%
-            justify-content: center
-            @media screen and ( max-width: 430px )
-                padding: 0px
-                max-width: 100%
+            box-sizing: border-box
+            min-width: 0
+            padding: 26px clamp(26px, 3.9vw, 100px)
+            gap: 24px
+            @media screen and ( max-width: 932px )
+                flex: none
+                flex-direction: column
+                width: 100%
+                max-width: 560px
+                padding: 0
+                gap: 12px
             .informationSection
                 display: flex
                 flex-direction: column
-                flex: 2
-                max-width: 70%
+                flex: 1
+                min-width: 0
                 justify-content: center
-                margin-left: 30px
                 .title
-                    font-size: 100px
+                    font-size: min(6.2vw, 150px)
+                    max-width: 7em
                     font-family: 'Scenarie Regular'
                     color: #000
-                    line-height: 80px
-                    @media screen and ( max-width: 430px )
-                        font-size: 50px
+                    line-height: 0.8
+                    @media screen and ( max-width: 932px )
+                        font-size: min(14vw, 84px)
                 .subtitle
                     font-family: 'Poppins Medium'
-                    font-size: 30px
+                    font-size: clamp(18px, 2vw, 40px)
                     color: #000
-                    margin-bottom: 35px
-                    line-height: 10px
-                    @media screen and ( max-width: 430px )
-                        font-size: 20px
-                        line-height: 24px
+                    margin-top: 6px
+                    margin-bottom: 24px
+                    line-height: 1.2
+                    @media screen and ( max-width: 932px )
+                        font-size: clamp(16px, 4.6vw, 26px)
                 .bookInformation
                     display: flex
-                    flex-direction: row
+                    flex-wrap: wrap
                     align-items: center
-                    @media screen and ( max-width: 430px )
-                        flex-direction: column
-                    .bookInformationText
+                    gap: 12px
+                    @media screen and ( max-width: 932px )
+                        gap: 8px
+                    .bookInformationText, .bookInformationTextBlack
                         display: flex
                         align-items: center
+                        box-sizing: border-box
                         border: 1px solid
-                        max-height: 30px
-                        height: 100%
+                        min-height: 50px
                         font-family: 'Poppins Medium'
-                        padding: 12px
-                        margin-right: 12px
-                        font-weight: 600
-                        @media screen and ( max-width: 430px )
-                            margin: 6px
+                        padding: 8px 12px
+                        white-space: nowrap
+                        @media screen and ( max-width: 932px )
+                            min-height: 44px
+                            font-size: 14px
                         img
                             padding-right: 6px
+                    .bookInformationText
+                        font-weight: 600
                     .bookInformationTextBlack
-                        display: flex
-                        align-items: center
-                        border: 1px solid
                         border-color: #000
-                        max-height: 30px
-                        height: 100%
                         background-color: #000
                         color: #fff
-                        font-family: 'Poppins Medium'
-                        padding: 12px
-                        margin-right: 12px
-                        img
-                            padding-right: 6px
                     img
                         width: 24px
                 .barSeparation
+                    box-sizing: border-box
                     border: 0.5px solid
                     margin-top: 16px
                     margin-bottom: 16px
@@ -112,27 +111,25 @@
                     width: 100%
                 .payButtonDiv
                     display: flex
-                    @media screen and ( max-width: 430px )
-                        justify-content: center
                     .payButton
                         display: flex
+                        box-sizing: border-box
                         background-color: #296ab0
                         color: #FFF
                         font-family: 'Poppins Regular'
                         margin-top: 12px
                         justify-content: center
                         padding: 12px
-                        width: 80%
+                        width: 100%
+                        max-width: 592px
                         cursor: pointer
                         &:hover
                             background-color: #00acad
             .moreInfo
                 display: flex
-                flex: 1
-                max-width: 30%
+                flex: none
                 align-items: center
                 justify-content: center
-                padding-right: 11px
                 .text
                     background-color: #296ab0
                     color: #FFF
@@ -143,20 +140,18 @@
                     border-radius: 30px
                     cursor: pointer
                     font-family: 'Poppins Regular'
+                    white-space: nowrap
                     &:hover
                         background-color: #00acad
-                img
-                    background-color: #296ab0
-                    cursor: pointer
-                    &:hover
-                        background-color: #00acad
+                    @media screen and ( max-width: 1200px )
+                        font-size: 14px
 
 .barSeparationProduct
     border: 0.5px solid
     border-color: #000
     width: 60%
     height: 0px
-    margin-left: 60px
+    margin-left: clamp(26px, 3.9vw, 100px)
     display: flex
 
 .image-container
@@ -167,11 +162,4 @@
         transition: transform 0.3s ease
 
     &.zoomed img
-        transform: scale(1.5)
-
-.productImage
-    .banniereInfo
-        transition: transform 0.3s ease
-
-    .banniereInfo.zoomed
         transform: scale(1.5)
