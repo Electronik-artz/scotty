@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/scotty/static/css/main.23dd8d7b.css",
-    "main.js": "/scotty/static/js/main.60a7f297.js",
+    "main.css": "/scotty/static/css/main.c1be5bde.css",
+    "main.js": "/scotty/static/js/main.b29b0b92.js",
     "static/js/453.222bef8d.chunk.js": "/scotty/static/js/453.222bef8d.chunk.js",
     "static/media/Banniere Home page.png": "/scotty/static/media/Banniere Home page.a13f512e7b00a471db27.png",
     "static/media/Benjamin Danet sur France Bleu Saint-Etienne 310123.mp3": "/scotty/static/media/Benjamin Danet sur France Bleu Saint-Etienne 310123.206874fb3c464d6d1b27.mp3",
@@ -62,19 +62,19 @@
     "static/media/books_1f4da.png": "/scotty/static/media/books_1f4da.2fa345cf5ee9a7361ca0.png",
     "static/media/Icon frais denvoie.png": "/scotty/static/media/Icon frais denvoie.024af6eb9858956038ac.png",
     "static/media/Icon ‚crivant.png": "/scotty/static/media/Icon ‚crivant.9027986bf27eaa4f2fa5.png",
-    "static/media/Nouveau projet (1).svg": "/scotty/static/media/Nouveau projet (1).97c1a2fb35ee319b2091cdf9c58110df.svg",
+    "static/media/Nouveau projet (1).svg": "/scotty/static/media/Nouveau projet (1).ce722b679e7ffcd89c9fd537a51ba62e.svg",
     "static/media/icon nompbre de page.png": "/scotty/static/media/icon nompbre de page.dbc279975a41ce287a84.png",
-    "static/media/ombre_svg.svg": "/scotty/static/media/ombre_svg.5b6785a9dffa48e751df3b3f255d7b7b.svg",
+    "static/media/ombre_svg.svg": "/scotty/static/media/ombre_svg.22ae3b09dbf6e1642801932cb210eee1.svg",
     "static/media/Scenarie-Display-DEMO-BF64f195a4b778a.ttf": "/scotty/static/media/Scenarie-Display-DEMO-BF64f195a4b778a.d3f2ab8deaa7ebd81746.ttf",
-    "static/media/ombreBooksSection.svg": "/scotty/static/media/ombreBooksSection.0497b9d208c9787c47f110f1196d437f.svg",
-    "static/media/right-arrow.svg": "/scotty/static/media/right-arrow.15617dce793b93b4edab36d72d95f2c7.svg",
+    "static/media/ombreBooksSection.svg": "/scotty/static/media/ombreBooksSection.e15fcd4a99f1a8927a5aca1758d5d642.svg",
+    "static/media/right-arrow.svg": "/scotty/static/media/right-arrow.532b2b9086d9d2014c5f69ce1882423b.svg",
     "index.html": "/scotty/index.html",
-    "main.23dd8d7b.css.map": "/scotty/static/css/main.23dd8d7b.css.map",
-    "main.60a7f297.js.map": "/scotty/static/js/main.60a7f297.js.map",
+    "main.c1be5bde.css.map": "/scotty/static/css/main.c1be5bde.css.map",
+    "main.b29b0b92.js.map": "/scotty/static/js/main.b29b0b92.js.map",
     "453.222bef8d.chunk.js.map": "/scotty/static/js/453.222bef8d.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.23dd8d7b.css",
-    "static/js/main.60a7f297.js"
+    "static/css/main.c1be5bde.css",
+    "static/js/main.b29b0b92.js"
   ]
 }
