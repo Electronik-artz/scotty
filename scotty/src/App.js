@@ -20,7 +20,6 @@ function App() {
             <ProductASSE />
             {!isMobile && <div className='barSeparationProduct' />}
             <ProductOM />
-            <Presse />
             <Contact />
         </div>
     );

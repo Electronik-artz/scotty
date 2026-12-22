@@ -61,17 +61,6 @@ const Header = () => {
                 {!isMobile && 
                     <div className='imageHeader'>
                         <img src={banniere} alt="Bannière d'accueil"/>
-                        <div className='quickAcces'>
-                            <div className='quickAccesTitle'>Accès rapide <img className='quickAccesArrow' src={arrow} alt="fleche de l'acces rapide"/></div>
-                            <div className='quickAccesImages'>
-                                <div className='quickAccesImagesDivLeft' onClick={() => scrollToSection('produit-asse')}>
-                                    <img src={QaASSE} alt="acces rapide ASSE"/>                                
-                                </div>
-                                <div className='quickAccesImagesDivRight' onClick={() => scrollToSection('produit-om')}>
-                                    <img src={QaOM} alt="acces rapide OM"/>
-                                </div>
-                            </div>
-                        </div>
                     </div>
                 }
                 <div className='mainHeader'>
